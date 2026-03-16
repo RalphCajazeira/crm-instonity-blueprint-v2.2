@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRM Instonity — Blueprint V2.2 Definitivo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <strong>CRM Instonity — Blueprint V2.2</strong>
+        <span>Documento executivo, funcional e técnico para diretoria, produto e desenvolvimento</span>
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="#visao">Visão</a>
+        <a href="#arquitetura">Arquitetura</a>
+        <a href="#kanban">Kanban</a>
+        <a href="#campos">Campos</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#relatorios">Relatórios</a>
+        <a href="#gestor">Gestão</a>
+        <a href="#implantacao">Implantação</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero" id="visao">
+    <div class="container hero-grid">
+      <div class="hero-card">
+        <div class="eyebrow">Blueprint CRM • Instonity</div>
+        <h1>Transformar o orçamento em um CRM profissional, integrado e compreensível para toda a empresa.</h1>
+        <p class="lead">
+          Este documento foi construído para apresentar o CRM do Instonity de forma clara para três públicos ao mesmo tempo: <strong>diretoria</strong>, <strong>gestão comercial</strong> e <strong>equipe de desenvolvimento</strong>. A proposta não é apenas listar campos e relatórios, mas explicar <strong>por que cada informação existe</strong>, <strong>como cada etapa ajuda a empresa</strong> e <strong>como isso melhora a capacidade de gestão</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#arquitetura">Ver arquitetura do CRM</a>
+          <a class="btn" href="#implantacao">Ver plano de implantação</a>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <div class="mini-card">
+          <strong>1</strong>
+          <span>Princípio central: <strong>Orçamento = Oportunidade de venda</strong>. Não há necessidade de duplicar cadastro em outro módulo.</span>
+        </div>
+        <div class="mini-card">
+          <strong>5</strong>
+          <span>Camadas que transformam um orçamento em CRM: funil, perfil, histórico, follow-up e inteligência gerencial.</span>
+        </div>
+        <div class="mini-card">
+          <strong>11</strong>
+          <span>Etapas sugeridas no Kanban para acompanhar da entrada do lead até o pós-venda.</span>
+        </div>
+        <div class="mini-card">
+          <strong>360°</strong>
+          <span>Visão completa do relacionamento com o cliente: comercial, técnica, produção, entrega, ocorrência e recorrência.</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>O que é CRM e por que isso importa no Instonity</h2>
+        <p>
+          CRM significa <strong>Customer Relationship Management</strong>, ou gestão do relacionamento com o cliente. Na prática, CRM é a organização de tudo que a empresa precisa saber para vender melhor, acompanhar melhor, não perder oportunidades e entender com clareza o que está acontecendo no time comercial.
+        </p>
+      </div>
+      <div class="grid-3">
+        <div class="panel">
+          <h3>Sem CRM estruturado</h3>
+          <ul class="checklist">
+            <li>O orçamento existe, mas o andamento comercial fica espalhado em conversas, memória do vendedor ou observações soltas.</li>
+            <li>A gestão não sabe com precisão quais clientes estão perto de fechar e quais estão esfriando.</li>
+            <li>Fica difícil cobrar ações do time comercial de forma justa e objetiva.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Com CRM estruturado</h3>
+          <ul class="checklist">
+            <li>Cada orçamento passa a mostrar o estágio real da negociação.</li>
+            <li>O gestor visualiza prioridades, gargalos, atrasos e previsão de faturamento.</li>
+            <li>O time comercial trabalha com rotina de follow-up e histórico claro.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Por que o Instonity tem vantagem</h3>
+          <ul class="checklist">
+            <li>O sistema já possui cliente, obra, contatos, valor, vendedores, captadores, prazo e dados do orçamento.</li>
+            <li>Isso reduz muito o esforço de implantação.</li>
+            <li>O projeto vira uma evolução do que já existe, e não a criação de outro sistema paralelo.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="arquitetura">
+    <div class="container">
+      <div class="section-head">
+        <h2>Arquitetura conceitual do CRM no Instonity</h2>
+        <p>
+          A proposta é simples e poderosa: <strong>cada orçamento deve ser tratado como uma oportunidade comercial</strong>. Em vez de cadastrar lead em um lugar, oportunidade em outro e orçamento em outro, o Instonity pode centralizar tudo em um único fluxo. Isso reduz retrabalho, evita inconsistência e aumenta a clareza para gestão e operação.
+        </p>
+      </div>
+
+      <div class="callout">
+        <h3>Princípio central do projeto</h3>
+        <p><strong>Orçamento = Oportunidade de venda.</strong> Tudo que o CRM precisa enxergar — origem, perfil, temperatura, histórico, follow-up, status, fase técnica, pós-venda — ficará ligado ao orçamento já existente.</p>
+      </div>
+
+      <div class="flow" style="margin-top:18px;">
+        <div class="stack-card">
+          <span class="phase crm">Camada 1</span>
+          <h3>Funil comercial</h3>
+          <p>Mostra em que etapa cada oportunidade está. É a espinha dorsal do Kanban.</p>
+        </div>
+        <div class="stack-card">
+          <span class="phase crm">Camada 2</span>
+          <h3>Perfil e contexto</h3>
+          <p>Explica quem é o cliente, o quão decidido ele está, o padrão da obra e de onde veio.</p>
+        </div>
+        <div class="stack-card">
+          <span class="phase crm">Camada 3</span>
+          <h3>Histórico e follow-up</h3>
+          <p>Organiza contatos, próximos passos, tarefas pendentes e alertas de negociação parada.</p>
+        </div>
+        <div class="stack-card">
+          <span class="phase ops">Camada 4</span>
+          <h3>Fase técnica e operação</h3>
+          <p>Conecta fechamento comercial com medição, caderno técnico, assinatura, produção, entrega e ocorrências.</p>
+        </div>
+        <div class="stack-card">
+          <span class="phase psv">Camada 5</span>
+          <h3>Pós-venda e inteligência</h3>
+          <p>Mostra satisfação, recorrência, problemas e relatórios que ajudam a melhorar a gestão.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Arquitetura funcional: entidades principais do CRM</h2>
+        <p>
+          Para a equipe de desenvolvimento, é importante traduzir o conceito do CRM em blocos funcionais claros. Abaixo está a visão das principais entidades e responsabilidades esperadas dentro do sistema.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <h3>Entidades principais</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Entidade</th>
+              <th>Papel no sistema</th>
+              <th>Por que existe</th>
+              <th>Observação de produto / técnica</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cliente</td>
+              <td>Cadastro da pessoa ou empresa</td>
+              <td>Centraliza relacionamento e histórico de compras</td>
+              <td>Pode ter múltiplos orçamentos e obras</td>
+            </tr>
+            <tr>
+              <td>Orçamento</td>
+              <td>Base da oportunidade comercial</td>
+              <td>É o núcleo do CRM dentro do Instonity</td>
+              <td>Deve carregar status comercial, técnico e operacional</td>
+            </tr>
+            <tr>
+              <td>Oportunidade</td>
+              <td>Conceito lógico da negociação ativa</td>
+              <td>Ajuda a equipe a pensar no orçamento como pipeline de venda</td>
+              <td>No Instonity, oportunidade e orçamento podem ser o mesmo registro</td>
+            </tr>
+            <tr>
+              <td>Interação</td>
+              <td>Registro do que aconteceu com o cliente</td>
+              <td>Cria memória da negociação</td>
+              <td>Precisa guardar tipo, data, responsável e descrição</td>
+            </tr>
+            <tr>
+              <td>Follow-up</td>
+              <td>Próxima ação planejada</td>
+              <td>Evita perda por falta de acompanhamento</td>
+              <td>Pode ser uma entidade separada ou derivada das interações</td>
+            </tr>
+            <tr>
+              <td>Caderno técnico</td>
+              <td>Documento técnico pós-venda</td>
+              <td>Formaliza o que será produzido</td>
+              <td>Precisa de status e data de assinatura</td>
+            </tr>
+            <tr>
+              <td>Produção</td>
+              <td>Execução operacional</td>
+              <td>Marca o início real do prazo após assinatura técnica</td>
+              <td>Deve usar a assinatura do caderno como marco inicial</td>
+            </tr>
+            <tr>
+              <td>Pós-venda</td>
+              <td>Acompanhamento após entrega</td>
+              <td>Mede satisfação, ocorrência e recorrência</td>
+              <td>Importante para indicação e recompra</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout" style="margin-top:18px;">
+        <h3>Conceito de oportunidade no Instonity</h3>
+        <p>
+          Em muitos CRMs, oportunidade é uma entidade separada do orçamento. No Instonity, a melhor estratégia é tratar o <strong>próprio orçamento como a oportunidade comercial</strong>. Isso simplifica o produto, reduz complexidade técnica e mantém todo o contexto da venda em um só lugar.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Ciclo completo do cliente dentro do CRM</h2>
+        <p>
+          O CRM precisa acompanhar o cliente do início ao fim. Isso é importante porque vender não termina quando o orçamento é enviado: a venda continua em negociação, passa pelo fechamento comercial, depois entra na fase de <strong>medição e elaboração do caderno técnico</strong>, segue para assinatura do cliente e só então avança para produção. Um CRM maduro acompanha essa jornada completa sem misturar fase comercial com fase técnica.
+        </p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Fluxo resumido corrigido</h3>
+          <p><strong>Lead → Qualificação → Orçamento → Negociação → Fechamento → Medição e caderno técnico → Assinatura do caderno → Produção → Entrega → Pós-venda</strong></p>
+          <ul class="checklist">
+            <li>Lead: entrou um potencial cliente.</li>
+            <li>Qualificação: entendemos se vale a pena investir esforço e como abordar.</li>
+            <li>Orçamento: proposta está sendo criada ou já foi enviada.</li>
+            <li>Negociação: ajustes, comparações, objeções e fechamento comercial.</li>
+            <li>Medição e caderno técnico: fase técnica realizada somente após a venda.</li>
+            <li>Assinatura do caderno: marco formal de aprovação técnica do cliente.</li>
+            <li>Produção: começa somente após a assinatura do caderno técnico.</li>
+            <li>Entrega e pós-venda: garantir experiência, qualidade e recorrência.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Por que esse ciclo ajuda a gestão</h3>
+          <ul class="checklist">
+            <li>Evita confundir atividade comercial com fase técnica de pós-fechamento.</li>
+            <li>Deixa claro que o prazo de entrega começa após a assinatura do caderno técnico.</li>
+            <li>Ajuda a descobrir se o gargalo está na venda, na medição, na aprovação técnica ou na produção.</li>
+            <li>Cria visão de longo prazo: não apenas “vendeu ou não vendeu”, mas “como vendeu, como aprovou tecnicamente e como foi entregue”.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kanban">
+    <div class="container">
+      <div class="section-head">
+        <h2>Kanban CRM proposto</h2>
+        <p>
+          O Kanban é a interface visual do CRM. Ele precisa mostrar o progresso de cada oportunidade e permitir leitura rápida das prioridades. Não é apenas uma tela bonita: é uma ferramenta de gestão diária. O gestor comercial deve conseguir abrir o Kanban e entender imediatamente o cenário do time. Neste fluxo corrigido, a <strong>medição não ocorre antes da venda</strong>; ela ocorre apenas após o fechamento, junto com a elaboração do caderno técnico.
+        </p>
+      </div>
+
+      <div class="board">
+        <div class="board-grid">
+          <div class="board-column">
+            <h3>1. Lead recebido</h3>
+            <div class="col-meta"><span>Topo do funil</span><span>6</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag blue">Instagram</span><span class="tag">Pesquisando</span></div>
+              <strong>#00356 • Belitani Abbud</strong>
+              <p>Cliente entrou recentemente. Momento ideal para velocidade e primeiro contato.</p>
+              <div class="kv"><div>Valor: R$ 4.542</div><div>Resp.: Felipe</div><div>Perfil: Alto padrão</div><div>Sem contato: 0 dias</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>2. Qualificação</h3>
+            <div class="col-meta"><span>Entendimento</span><span>4</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag orange">Comparando</span><span class="tag green">Quente</span></div>
+              <strong>#00378 • Rodrigo Rossi</strong>
+              <p>Já sabemos tipo de obra, padrão da cliente e nível de urgência. Time decide abordagem ideal.</p>
+              <div class="kv"><div>Obra: Lavanderia</div><div>Origem: Indicação</div><div>Ticket: R$ 12.800</div><div>Próx. contato: amanhã</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>3. Orçamento em elaboração</h3>
+            <div class="col-meta"><span>Preparação</span><span>5</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag">Urgente</span><span class="tag blue">Mármore</span></div>
+              <strong>#00402 • Marco Barral</strong>
+              <p>Fase crítica para prazo comercial. Se demorar demais, a oportunidade esfria.</p>
+              <div class="kv"><div>Entrada: 14/03</div><div>Previsão envio: hoje</div><div>Perfil: Luxo AAA</div><div>Captador: André</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>4. Orçamento enviado</h3>
+            <div class="col-meta"><span>Em espera ativa</span><span>7</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag orange">Morno</span><span class="tag red">Sem contato 4d</span></div>
+              <strong>#00297 • Aurilice Andrade</strong>
+              <p>Cliente recebeu proposta. Aqui nasce a maior parte das perdas por falta de follow-up.</p>
+              <div class="kv"><div>Valor: R$ 640</div><div>Envio: 12/03</div><div>Próx. follow-up: hoje</div><div>Responsável: Felipe</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>5. Negociação</h3>
+            <div class="col-meta"><span>Fundo do funil</span><span>6</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag green">Quentíssimo</span><span class="tag orange">Comparando</span></div>
+              <strong>#00238 • Gavazza</strong>
+              <p>Aqui ficam oportunidades que pedem ação gerencial: desconto, prazo, apoio técnico ou negociação estratégica.</p>
+              <div class="kv"><div>Valor: R$ 2.344</div><div>Previsão: 20/03</div><div>Prob.: 90%</div><div>Motivo atual: preço</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>6. Fechamento</h3>
+            <div class="col-meta"><span>Venda ganha</span><span>3</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag green">Aprovado</span><span class="tag">PIX</span></div>
+              <strong>#00391 • Rosana Teixeira</strong>
+              <p>Negociação venceu. A partir daqui começa a fase técnica do pós-fechamento.</p>
+              <div class="kv"><div>Valor: R$ 8.550</div><div>Fechou em: 3 dias</div><div>Canal: Loja</div><div>Ticket: Médio</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>7. Medição e caderno técnico</h3>
+            <div class="col-meta"><span>Pós-venda técnica</span><span>4</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag blue">Em medição</span><span class="tag">Caderno em elaboração</span></div>
+              <strong>#00376 • Rosana Teixeira</strong>
+              <p>Fase técnica realizada somente após o fechamento, com medição em obra e elaboração do caderno técnico.</p>
+              <div class="kv"><div>Medição: 21/03</div><div>Resp.: Técnico</div><div>Material: Granito</div><div>Status: aguardando validação</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>8. Assinatura do caderno</h3>
+            <div class="col-meta"><span>Aprovação técnica</span><span>2</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag orange">Aguardando assinatura</span><span class="tag">Prazo não iniciado</span></div>
+              <strong>#00410 • Felipe Pedrosa</strong>
+              <p>O cliente precisa assinar o caderno técnico. Somente após essa assinatura começa de fato o prazo de entrega.</p>
+              <div class="kv"><div>Caderno enviado: 15/04</div><div>Assinatura: pendente</div><div>Situação: aguardando cliente</div><div>Responsável: Comercial</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>9. Produção</h3>
+            <div class="col-meta"><span>Operação</span><span>4</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag blue">Em produção</span><span class="tag green">Prazo iniciado</span></div>
+              <strong>#00411 • Carla Nunes</strong>
+              <p>A produção só começa depois da assinatura do caderno técnico, que também marca o início oficial do prazo de entrega.</p>
+              <div class="kv"><div>Assinatura: 18/04</div><div>Prazo entrega: 30 dias</div><div>Status obra: corte</div><div>Equipe: Salvador</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>10. Entrega</h3>
+            <div class="col-meta"><span>Conclusão</span><span>2</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag green">Entregue</span><span class="tag">Aguard. feedback</span></div>
+              <strong>#00415 • Marcos Silva</strong>
+              <p>Entrega concluída. O CRM continua acompanhando para validar experiência e possíveis ocorrências.</p>
+              <div class="kv"><div>Entrega real: 15/05</div><div>Instalação: concluída</div><div>Situação: satisfeito</div><div>Origem: Re-compra</div></div>
+            </div>
+          </div>
+
+          <div class="board-column">
+            <h3>11. Pós-venda</h3>
+            <div class="col-meta"><span>Retenção</span><span>5</span></div>
+            <div class="kanban-card">
+              <div class="tag-row"><span class="tag green">NPS 9</span><span class="tag blue">Cliente recorrente</span></div>
+              <strong>#00418 • Carla Nunes</strong>
+              <p>Etapa que revela qualidade percebida, chance de indicação e necessidade de assistência.</p>
+              <div class="kv"><div>Feedback: ótimo</div><div>Ocorrência: nenhuma</div><div>Canal futuro: indicação</div><div>Status: concluído</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="panel">
+          <h3>Por que o Kanban precisa dessas etapas</h3>
+          <ul class="checklist">
+            <li>Cada etapa responde a uma pergunta objetiva: “em que momento exato da jornada esta oportunidade está?”</li>
+            <li>Sem isso, tudo parece “em andamento”, o que atrapalha cobrança, previsão e priorização.</li>
+            <li>Ao separar envio, negociação, fechamento, medição/caderno e assinatura técnica, o gestor enxerga com precisão onde o processo está travando.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Estados alternativos obrigatórios</h3>
+          <ul class="checklist">
+            <li><strong>Em espera:</strong> cliente ou obra pausados, mas ainda com chance real de voltar.</li>
+            <li><strong>Perdido:</strong> oportunidade encerrada, com motivo de perda registrado.</li>
+            <li>Esses estados são essenciais para não mascarar a saúde do pipeline.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="campos">
+    <div class="container">
+      <div class="section-head">
+        <h2>Campos do CRM: o que cadastrar, por que cadastrar e como isso ajuda</h2>
+        <p>
+          O objetivo dos campos não é burocracia. O objetivo é dar contexto para a venda. Um bom campo é aquele que ajuda alguém a decidir, agir, priorizar, analisar ou aprender algo. Abaixo estão os principais blocos de informação que recomendamos incorporar ou estruturar melhor dentro do orçamento.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <h3>Bloco 1 — Contexto comercial e perfil</h3>
+        <p>Esses campos ajudam o vendedor a abordar melhor e o gestor a segmentar o pipeline.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Campo</th>
+              <th>Exemplo de valores</th>
+              <th>Por que precisa</th>
+              <th>Como ajuda o gestor comercial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Origem do lead</td>
+              <td>Instagram, Indicação, Arquiteto, Loja, Google, Re-compra</td>
+              <td>Permite entender de onde vêm os clientes e quais canais geram mais negócio.</td>
+              <td>Ajuda a decidir onde investir energia, mídia, parcerias e equipe.</td>
+            </tr>
+            <tr>
+              <td>Canal de aquisição</td>
+              <td>Loja, Fábrica, Mídia, Telefone passivo, Vendedores</td>
+              <td>Diferencia a origem da porta de entrada operacional do cliente.</td>
+              <td>Mostra qual canal está convertendo melhor e onde a empresa precisa melhorar atendimento.</td>
+            </tr>
+            <tr>
+              <td>Perfil de decisão</td>
+              <td>Pesquisando, Comparando fornecedores, Já decidiu fazer, Urgente</td>
+              <td>Mostra o momento mental do cliente na compra.</td>
+              <td>Permite cobrar abordagem certa: educação, diferenciação, velocidade ou fechamento.</td>
+            </tr>
+            <tr>
+              <td>Perfil econômico</td>
+              <td>Econômico, Médio padrão, Alto padrão, Luxo AAA</td>
+              <td>Ajuda a entender padrão da obra e adequação de proposta, material e discurso.</td>
+              <td>Permite segmentar ticket, portfólio, conversão e rentabilidade por perfil.</td>
+            </tr>
+            <tr>
+              <td>Tipo de obra</td>
+              <td>Cozinha, Banheiro, Lavanderia, Fachada, Escada, Reforma</td>
+              <td>Mostra em que tipo de demanda a empresa vende mais.</td>
+              <td>Gera visão por categoria de produto e ajuda a montar campanhas ou especialização comercial.</td>
+            </tr>
+            <tr>
+              <td>Material principal</td>
+              <td>Granito, Mármore, Quartzo, Quartzito, Dekton</td>
+              <td>Identifica qual tipo de material está girando no comercial.</td>
+              <td>Ajuda a prever mix de vendas, margens, estoque e treinamento de equipe.</td>
+            </tr>
+            <tr>
+              <td>Ticket / faixa de valor</td>
+              <td>Até 5 mil, 5 a 20 mil, 20 a 50 mil, 50 mil +</td>
+              <td>Organiza oportunidades por relevância econômica.</td>
+              <td>Ajuda o gestor a priorizar carteira, distribuir esforço e acompanhar perfil de faturamento.</td>
+            </tr>
+            <tr>
+              <td>Localização da obra</td>
+              <td>Salvador, Camaçari, Mata de São João</td>
+              <td>Permite visão geográfica das oportunidades.</td>
+              <td>Ajuda a analisar mercado, logística, rota comercial e expansão.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px;">
+        <h3>Bloco 2 — Andamento, previsão e priorização</h3>
+        <p>Esses campos transformam o orçamento em uma oportunidade gerenciável.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Campo</th>
+              <th>Exemplo de valores</th>
+              <th>Por que precisa</th>
+              <th>Como ajuda o gestor comercial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Status do funil</td>
+              <td>Lead recebido, Qualificação, Orçamento enviado, Negociação, Fechamento...</td>
+              <td>Define em que etapa real a oportunidade está.</td>
+              <td>Mostra claramente o pipeline e os gargalos do processo.</td>
+            </tr>
+            <tr>
+              <td>Situação / termômetro</td>
+              <td>Frio, Morno, Quente, Quentíssimo</td>
+              <td>Expressa proximidade percebida do fechamento.</td>
+              <td>Ajuda a separar oportunidades promissoras das que exigem reaceleração.</td>
+            </tr>
+            <tr>
+              <td>Previsão de fechamento</td>
+              <td>20/03/2026</td>
+              <td>Permite organizar expectativa temporal de venda.</td>
+              <td>Ajuda a prever faturamento e cobrar ação antes do vencimento do timing.</td>
+            </tr>
+            <tr>
+              <td>Probabilidade de fechamento</td>
+              <td>20%, 40%, 70%, 90%</td>
+              <td>Traduz percepção comercial em peso gerencial.</td>
+              <td>Permite montar pipeline ponderado e previsões mais realistas.</td>
+            </tr>
+            <tr>
+              <td>Prioridade</td>
+              <td>Baixa, Média, Alta, Urgente</td>
+              <td>Ajuda a ordenar ação do time.</td>
+              <td>Evita que oportunidades críticas recebam o mesmo tratamento que oportunidades secundárias.</td>
+            </tr>
+            <tr>
+              <td>Motivo de espera</td>
+              <td>Aguardando cliente, aguardando arquiteto, aguardando obra, aguardando definição de material</td>
+              <td>Evita que oportunidades pausadas pareçam abandono.</td>
+              <td>Dá transparência ao pipeline e ajuda o gestor a separar pausa real de negligência comercial.</td>
+            </tr>
+            <tr>
+              <td>Motivo de perda</td>
+              <td>Preço, concorrente, prazo, desistência, sem resposta</td>
+              <td>Permite aprender com derrotas comerciais.</td>
+              <td>Ajuda a identificar padrões e direcionar melhoria comercial ou operacional.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px;">
+        <h3>Bloco 3 — Relacionamento e follow-up</h3>
+        <p>Sem esse bloco, o CRM vira apenas cadastro. Com ele, o sistema passa a gerir relacionamento.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Campo</th>
+              <th>Exemplo</th>
+              <th>Por que precisa</th>
+              <th>Como ajuda o gestor comercial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Último contato</td>
+              <td>16/03/2026 às 14:30</td>
+              <td>Mostra quando o cliente foi atendido por último.</td>
+              <td>Permite encontrar oportunidades frias por falta de ação.</td>
+            </tr>
+            <tr>
+              <td>Próximo follow-up</td>
+              <td>18/03/2026 às 10:00</td>
+              <td>Define a próxima ação esperada.</td>
+              <td>Transforma o Kanban em ferramenta de rotina, e não só de visualização.</td>
+            </tr>
+            <tr>
+              <td>Tipo do próximo contato</td>
+              <td>Ligação, WhatsApp, visita, reunião</td>
+              <td>Ajuda a tornar a tarefa objetiva.</td>
+              <td>Facilita cobrança: não basta “falar com cliente”, é preciso saber como.</td>
+            </tr>
+            <tr>
+              <td>Responsável pelo follow-up</td>
+              <td>Felipe, Jorge, Patrícia</td>
+              <td>Define dono da próxima ação.</td>
+              <td>Evita limbo operacional e melhora responsabilidade individual.</td>
+            </tr>
+            <tr>
+              <td>Dias sem contato</td>
+              <td>4 dias</td>
+              <td>Campo calculado que mostra inatividade.</td>
+              <td>Ajuda o gestor a bater o olho e identificar risco de perda por abandono.</td>
+            </tr>
+            <tr>
+              <td>Timeline de atividades</td>
+              <td>Envio de orçamento, pedido de revisão, visita, objeção de preço</td>
+              <td>Constrói memória real da negociação.</td>
+              <td>Permite entender contexto sem depender só do vendedor atual.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px;">
+        <h3>Bloco 4 — Fase técnica pós-venda</h3>
+        <p>Esses campos são fundamentais para separar corretamente venda, aprovação técnica e operação.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Campo</th>
+              <th>Exemplo</th>
+              <th>Por que precisa</th>
+              <th>Como ajuda gestão e operação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Data da medição</td>
+              <td>21/03/2026</td>
+              <td>Marca o início da validação técnica pós-venda.</td>
+              <td>Ajuda a medir velocidade entre fechamento e ação técnica.</td>
+            </tr>
+            <tr>
+              <td>Status do caderno técnico</td>
+              <td>Em elaboração, enviado, ajustando, aprovado</td>
+              <td>Mostra claramente onde está a fase técnica.</td>
+              <td>Evita que a produção seja cobrada antes da validação correta.</td>
+            </tr>
+            <tr>
+              <td>Data de envio do caderno</td>
+              <td>15/04/2026</td>
+              <td>Mostra quando o cliente recebeu a documentação técnica.</td>
+              <td>Ajuda a medir tempo de resposta do cliente e eficiência interna.</td>
+            </tr>
+            <tr>
+              <td>Data da assinatura do caderno</td>
+              <td>18/04/2026</td>
+              <td>É o marco formal que libera a produção.</td>
+              <td>Define o início real do prazo prometido ao cliente.</td>
+            </tr>
+            <tr>
+              <td>Prazo de entrega</td>
+              <td>30 dias</td>
+              <td>Precisa ser contado a partir da assinatura do caderno.</td>
+              <td>Evita conflito entre comercial, técnico e produção.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout" style="margin-top:18px;">
+        <h3>Resumo executivo dos campos</h3>
+        <p>
+          Em termos simples: <strong>os campos de perfil ajudam a entender quem é o cliente</strong>; <strong>os campos de andamento ajudam a entender em que ponto da jornada ele está</strong>; <strong>os campos de follow-up ajudam a garantir que alguém faça a próxima ação certa no momento certo</strong>; e <strong>os campos técnicos garantem que a empresa não misture venda com início real do prazo operacional</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Histórico de interações e por que ele é indispensável</h2>
+        <p>
+          Um dos maiores problemas comerciais em empresas é a dependência da memória de quem atendeu. Se a pessoa sai, entra em férias ou muda de função, a empresa perde contexto. A timeline resolve isso: ela cria memória institucional da negociação.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3>O que registrar na timeline</h3>
+          <ul class="checklist">
+            <li>Data e hora do contato.</li>
+            <li>Usuário responsável.</li>
+            <li>Tipo de interação: ligação, WhatsApp, visita, reunião, envio, revisão, ocorrência, pós-venda.</li>
+            <li>Resumo objetivo do que aconteceu.</li>
+            <li>Próximo passo esperado.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Como isso ajuda</h3>
+          <ul class="checklist">
+            <li>O gestor consegue auditar a condução da oportunidade.</li>
+            <li>Outro vendedor consegue assumir a negociação com contexto.</li>
+            <li>O time aprende padrões: quais objeções aparecem mais, o que acelera venda, o que trava.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">12/03 • 09:40</div>
+          <div class="timeline-body">
+            <strong>Lead recebido pelo Instagram</strong>
+            <p>Cliente informou interesse em lavanderia e bancada. Perfil de decisão inicial: pesquisando.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">13/03 • 15:10</div>
+          <div class="timeline-body">
+            <strong>Primeiro contato via WhatsApp</strong>
+            <p>Cliente comparando fornecedores. Solicitou opções de granito e quartzito.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">14/03 • 18:20</div>
+          <div class="timeline-body">
+            <strong>Orçamento enviado</strong>
+            <p>Proposta enviada com prazo de validade. Próximo follow-up agendado para 16/03.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">16/03 • 11:00</div>
+          <div class="timeline-body">
+            <strong>Cliente pediu revisão</strong>
+            <p>Solicitou alternativa com material de menor custo. Motivo principal percebido: preço.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">18/03 • 17:35</div>
+          <div class="timeline-body">
+            <strong>Nova proposta e aquecimento da negociação</strong>
+            <p>Situação alterada para Quente. Previsão de fechamento ajustada para 20/03.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">22/03 • 10:20</div>
+          <div class="timeline-body">
+            <strong>Venda fechada e abertura da fase técnica</strong>
+            <p>Cliente aprovou a proposta comercial. Equipe técnica acionada para medição e elaboração do caderno.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Follow-up: o que é e por que quase sempre decide a venda</h2>
+        <p>
+          Em muitas empresas, a perda não acontece porque o orçamento estava ruim. Ela acontece porque ninguém acompanhou direito. Follow-up é a disciplina de voltar ao cliente no momento certo, com a abordagem certa. É uma das partes mais valiosas de um CRM profissional.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="panel">
+          <h3>Sem follow-up estruturado</h3>
+          <p>O vendedor lembra “de cabeça”, esquece prioridades, some de algumas oportunidades e volta tarde demais. O gestor também não consegue cobrar com base objetiva.</p>
+        </div>
+        <div class="panel">
+          <h3>Com follow-up estruturado</h3>
+          <p>O sistema mostra quem precisa ser contatado, por quem, quando e por qual canal. O vendedor sabe o que fazer; o gestor sabe o que cobrar.</p>
+        </div>
+        <div class="panel">
+          <h3>O que vira alerta</h3>
+          <p>Sem contato há X dias, follow-up atrasado, previsão de fechamento vencida, orçamento enviado sem retorno, negociação parada.</p>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-top:18px;">
+        <h3>Impacto no gestor comercial</h3>
+        <p>
+          O follow-up tira a gestão do campo subjetivo. Em vez de perguntar “como está aquele cliente?”, o gestor passa a perguntar “por que este orçamento está há 5 dias sem contato e com follow-up vencido?”. Isso aumenta objetividade, velocidade e responsabilidade do time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="dashboard">
+    <div class="container">
+      <div class="section-head">
+        <h2>Dashboard executivo sugerido</h2>
+        <p>
+          Antes mesmo de entrar nos relatórios detalhados, a diretoria e a gestão comercial precisam de um painel-resumo que permita leitura rápida da saúde do comercial e do pós-venda. O objetivo do dashboard é responder em poucos segundos: “como está a operação comercial agora?”.
+        </p>
+      </div>
+
+      <div class="grid-4">
+        <div class="metric">
+          <div class="metric-label">Pipeline total</div>
+          <strong>R$ 1,24 mi</strong>
+          <p>Valor bruto das oportunidades em aberto. Mostra o tamanho atual da carteira.</p>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Pipeline ponderado</div>
+          <strong>R$ 780 mil</strong>
+          <p>Valor ajustado pela probabilidade de fechamento. Mais útil para previsão realista.</p>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Follow-ups pendentes</div>
+          <strong>18</strong>
+          <p>Mostra volume de ações que precisam ser executadas pelo time.</p>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Oportunidades sem contato</div>
+          <strong>7</strong>
+          <p>Indica risco de perda silenciosa por abandono comercial.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="panel">
+          <h3>Por que o dashboard importa</h3>
+          <ul class="checklist">
+            <li>Dá leitura rápida da saúde do funil.</li>
+            <li>Ajuda a diretoria a acompanhar sem abrir relatórios complexos.</li>
+            <li>Permite a gestão diária do comercial com foco em ação.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Indicadores recomendados</h3>
+          <ul class="checklist">
+            <li>Pipeline total e ponderado</li>
+            <li>Vendas do mês</li>
+            <li>Conversão</li>
+            <li>Ticket médio</li>
+            <li>Follow-ups pendentes</li>
+            <li>Oportunidades paradas</li>
+            <li>Pós-vendas pendentes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="relatorios">
+    <div class="container">
+      <div class="section-head">
+        <h2>Relatórios: o que medir, por que medir e como isso ajuda a gestão comercial</h2>
+        <p>
+          Relatório bom não é relatório bonito. Relatório bom é o que ajuda a tomar decisão. Abaixo estão os principais relatórios recomendados para transformar o Instonity em um CRM maduro e útil para gerência comercial.
+        </p>
+      </div>
+
+      <div class="grid-4">
+        <div class="metric">
+          <div class="metric-label">Pipeline total</div>
+          <strong>R$ 1,24 mi</strong>
+          <p>Soma das oportunidades em aberto. Ajuda a ver tamanho atual da carteira comercial.</p>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Pipeline ponderado</div>
+          <strong>R$ 780 mil</strong>
+          <p>Valor do pipeline ajustado pela probabilidade de fechamento. Mais realista para previsão.</p>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Conversão</div>
+          <strong>32%</strong>
+          <p>Mostra a capacidade do time de transformar leads e orçamentos em vendas.</p>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Ticket médio</div>
+          <strong>R$ 8,4 mil</strong>
+          <p>Ajuda a entender padrão de venda e produtividade por oportunidade.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px;">
+        <h3>Relatórios recomendados</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Relatório</th>
+              <th>O que mostra</th>
+              <th>Por que é importante</th>
+              <th>Como ajuda o gestor comercial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Funil de vendas</td>
+              <td>Quantidade e valor em cada etapa do Kanban.</td>
+              <td>Mostra onde o processo está enchendo ou travando.</td>
+              <td>Ajuda a identificar gargalos: falta de qualificação, pouco follow-up, negociação fraca, etc.</td>
+            </tr>
+            <tr>
+              <td>Conversão por etapa</td>
+              <td>Quanto sai de Lead para Orçamento, de Orçamento para Negociação e de Negociação para Fechamento.</td>
+              <td>Permite entender onde a empresa perde mais eficiência.</td>
+              <td>Ajuda a treinar a etapa certa, em vez de culpar o processo inteiro.</td>
+            </tr>
+            <tr>
+              <td>Vendas por vendedor</td>
+              <td>Quantidade de oportunidades, fechamentos, valor vendido e conversão por vendedor.</td>
+              <td>Dá visão justa da performance individual.</td>
+              <td>Ajuda em coaching, metas, distribuição de carteira e reconhecimento.</td>
+            </tr>
+            <tr>
+              <td>Vendas por captador</td>
+              <td>Quanto cada captador ou parceiro gera em oportunidades e fechamentos.</td>
+              <td>Ajuda a medir qualidade da origem parceira.</td>
+              <td>Permite reforçar parceiros bons e rever os que trazem pouco resultado.</td>
+            </tr>
+            <tr>
+              <td>Origem do lead</td>
+              <td>Volume, valor e conversão por origem.</td>
+              <td>Mostra quais canais realmente trazem receita.</td>
+              <td>Ajuda a decidir investimento em mídia, indicação, arquitetura, loja e equipe.</td>
+            </tr>
+            <tr>
+              <td>Perfil do cliente</td>
+              <td>Distribuição e conversão por perfil de decisão e perfil econômico.</td>
+              <td>Ajuda a entender comportamento da carteira.</td>
+              <td>Permite adaptar discurso, proposta e prioridade comercial.</td>
+            </tr>
+            <tr>
+              <td>Tipo de obra</td>
+              <td>Volume e valor por cozinha, banheiro, fachada, reforma, etc.</td>
+              <td>Mostra onde a empresa é mais forte comercialmente.</td>
+              <td>Ajuda a direcionar foco comercial e materiais promocionais.</td>
+            </tr>
+            <tr>
+              <td>Material vendido</td>
+              <td>Quantidade e valor por granito, mármore, quartzo, quartzito, etc.</td>
+              <td>Mostra mix comercial real.</td>
+              <td>Ajuda em estoque, margem, treinamento técnico e estratégia de portfólio.</td>
+            </tr>
+            <tr>
+              <td>Tempo médio de fechamento</td>
+              <td>Dias entre a entrada do lead e o fechamento.</td>
+              <td>Mostra ciclo comercial da empresa.</td>
+              <td>Ajuda o gestor a calibrar expectativa, metas e urgência do follow-up.</td>
+            </tr>
+            <tr>
+              <td>Oportunidades paradas</td>
+              <td>Orçamentos sem contato, sem avanço ou com follow-up vencido.</td>
+              <td>Evita perda silenciosa por negligência.</td>
+              <td>Ajuda o gestor a agir antes da oportunidade morrer.</td>
+            </tr>
+            <tr>
+              <td>Motivos de perda</td>
+              <td>Preço, prazo, concorrência, desistência, obra parada, sem resposta.</td>
+              <td>Transforma perda em aprendizado.</td>
+              <td>Ajuda a corrigir posicionamento comercial, oferta ou operação.</td>
+            </tr>
+            <tr>
+              <td>Distribuição geográfica</td>
+              <td>Oportunidades e vendas por cidade ou região.</td>
+              <td>Mostra concentração de mercado e oportunidade territorial.</td>
+              <td>Ajuda em expansão, presença física, logística e estratégia local.</td>
+            </tr>
+            <tr>
+              <td>Pós-venda e ocorrências</td>
+              <td>Clientes satisfeitos, insatisfeitos, problemas abertos e recorrência.</td>
+              <td>Conecta comercial com qualidade percebida.</td>
+              <td>Ajuda o gestor a proteger reputação, indicação e retorno de cliente.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px;">
+        <h3>Relatórios da fase técnica e operacional</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Relatório</th>
+              <th>O que mostra</th>
+              <th>Por que é importante</th>
+              <th>Como ajuda a empresa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tempo entre fechamento e medição</td>
+              <td>Dias entre venda ganha e primeira ação técnica</td>
+              <td>Mostra velocidade de transição comercial → técnica</td>
+              <td>Ajuda a evitar sensação de abandono após a venda</td>
+            </tr>
+            <tr>
+              <td>Tempo até envio do caderno</td>
+              <td>Dias para elaboração e envio do caderno técnico</td>
+              <td>Revela eficiência da equipe técnica</td>
+              <td>Mostra se o gargalo está na elaboração do documento</td>
+            </tr>
+            <tr>
+              <td>Tempo até assinatura do caderno</td>
+              <td>Dias entre envio e aprovação do cliente</td>
+              <td>Mostra velocidade de validação técnica</td>
+              <td>Ajuda a separar atraso interno de atraso do cliente</td>
+            </tr>
+            <tr>
+              <td>Tempo entre assinatura e entrega</td>
+              <td>Prazo operacional real</td>
+              <td>É o prazo mais correto para avaliar produção</td>
+              <td>Evita medir operação com marco errado</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="gestor">
+    <div class="container">
+      <div class="section-head">
+        <h2>O que tudo isso ajuda o gestor comercial a fazer, na prática</h2>
+        <p>
+          Esta é a parte mais importante do projeto. CRM não existe para “ter mais informações”. CRM existe para melhorar a capacidade de gestão. Abaixo está a tradução prática do benefício gerencial.
+        </p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <strong>1. Priorizar melhor o trabalho do time</strong>
+          <p>Com termômetro, previsão, ticket, perfil e dias sem contato, o gestor sabe quais oportunidades merecem atenção imediata e quais podem seguir fluxo normal.</p>
+        </div>
+        <div class="faq-item">
+          <strong>2. Cobrar com objetividade</strong>
+          <p>Em vez de cobrança vaga, a conversa fica baseada em fatos: follow-up vencido, oportunidade parada, previsão vencida, negociação sem atualização.</p>
+        </div>
+        <div class="faq-item">
+          <strong>3. Entender gargalos do funil</strong>
+          <p>Se muita coisa entra mas pouca vai para negociação, o problema está na qualificação ou no orçamento. Se fecha comercialmente mas trava depois, o problema pode estar na medição, no caderno técnico, no envio para assinatura ou na aprovação do cliente.</p>
+        </div>
+        <div class="faq-item">
+          <strong>4. Prever faturamento com mais segurança</strong>
+          <p>Com previsão de fechamento, probabilidade e pipeline ponderado, o gestor deixa de olhar apenas para “valor total de orçamentos” e passa a enxergar receita provável.</p>
+        </div>
+        <div class="faq-item">
+          <strong>5. Treinar melhor os vendedores</strong>
+          <p>O CRM mostra onde cada vendedor é forte ou fraco: qualificação, negociação, velocidade, ticket, follow-up, conversão, origem que performa melhor.</p>
+        </div>
+        <div class="faq-item">
+          <strong>6. Melhorar estratégia comercial da empresa</strong>
+          <p>Com relatórios de origem, material, tipo de obra, localização e perfil, a empresa deixa de decidir com base em impressão e passa a decidir com base em padrão real.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Motivos de perda: por que esta seção é obrigatória</h2>
+        <p>
+          Vender bem não é só entender por que a empresa ganha; é também entender por que ela perde. Registrar motivos de perda é uma das práticas mais importantes de um CRM maduro, porque transforma derrota comercial em aprendizado organizacional.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Motivos recomendados</h3>
+          <ul class="checklist">
+            <li>Preço acima do esperado</li>
+            <li>Concorrente mais barato</li>
+            <li>Prazo não atendeu</li>
+            <li>Cliente desistiu da obra</li>
+            <li>Cliente parou de responder</li>
+            <li>Projeto alterado / cancelado</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Como isso ajuda a empresa</h3>
+          <ul class="checklist">
+            <li>Mostra se a principal objeção é comercial, operacional ou de posicionamento.</li>
+            <li>Ajuda a corrigir discurso, preço, prazo ou processo interno.</li>
+            <li>Evita repetir os mesmos erros sem perceber.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Caderno técnico: por que ele precisa ser explicado claramente</h2>
+        <p>
+          Para diretoria e para desenvolvimento, esta seção é crítica. O caderno técnico não é apenas um documento operacional; ele é o elo entre a venda e a execução. Sem ele, a empresa corre risco de produzir com base em expectativa, e não em validação formal.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="panel">
+          <h3>Função do caderno técnico</h3>
+          <p>Consolidar definições técnicas do que será produzido, com base na medição e nas decisões finais do projeto.</p>
+        </div>
+        <div class="panel">
+          <h3>Por que exige assinatura</h3>
+          <p>A assinatura formaliza que o cliente validou tecnicamente o que será executado, reduzindo conflito futuro.</p>
+        </div>
+        <div class="panel">
+          <h3>Por que o prazo começa aqui</h3>
+          <p>Porque só após a validação técnica a empresa tem segurança real sobre o que precisa produzir e entregar.</p>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-top:18px;">
+        <h3>Mensagem importante para apresentação</h3>
+        <p>
+          <strong>Fechamento comercial não significa início imediato da produção.</strong> Entre esses dois momentos existe uma fase técnica obrigatória. O sistema precisa refletir isso para que prazo, cobrança e relatórios sejam corretos.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Pós-venda: por que ele precisa fazer parte do CRM</h2>
+        <p>
+          Muita gente acha que CRM termina quando a venda fecha. Na verdade, o pós-venda é uma continuação do relacionamento. Ele mostra se a experiência prometida foi realmente entregue, se houve problema, se o cliente pode indicar novos negócios e se há chance de recompra.
+        </p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Informações recomendadas de pós-venda</h3>
+          <ul class="checklist">
+            <li>Data da entrega real.</li>
+            <li>Data do contato pós-venda.</li>
+            <li>Resultado: satisfeito, satisfeito com ressalvas, insatisfeito, não respondeu.</li>
+            <li>Ocorrência: avaria, ajuste, atraso, assistência, reclamação.</li>
+            <li>Status da ocorrência: aberta, em análise, resolvida, encerrada.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Por que isso ajuda a gestão</h3>
+          <ul class="checklist">
+            <li>Protege reputação e reduz desgaste silencioso.</li>
+            <li>Ajuda a identificar problemas operacionais que impactam comercial.</li>
+            <li>Cria base para indicação, re-compra e fortalecimento da marca.</li>
+            <li>Conecta venda com experiência real do cliente.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Benefícios estratégicos para a empresa</h2>
+        <p>
+          A implantação do CRM no Instonity não gera valor apenas para o vendedor. Ela profissionaliza a empresa como um todo. O maior ganho não é “ter mais informação”, mas sim criar capacidade de gestão, previsibilidade e escala.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="panel">
+          <h3>Para a diretoria</h3>
+          <ul class="checklist">
+            <li>Mais previsibilidade de faturamento</li>
+            <li>Maior visibilidade do pipeline</li>
+            <li>Decisões menos intuitivas e mais orientadas por dados</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Para o comercial</h3>
+          <ul class="checklist">
+            <li>Mais organização das negociações</li>
+            <li>Mais disciplina de acompanhamento</li>
+            <li>Menos perda por esquecimento ou falta de contexto</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Para a operação</h3>
+          <ul class="checklist">
+            <li>Menos conflito sobre prazos</li>
+            <li>Mais clareza sobre quando começa a responsabilidade produtiva</li>
+            <li>Melhor integração entre venda, técnica e entrega</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Filtros do Kanban e da gestão</h2>
+        <p>
+          Filtros são fundamentais porque o Kanban precisa servir tanto para visão geral quanto para análises específicas. Sem filtros, a tela fica bonita; com filtros, ela vira ferramenta de gestão operacional e estratégica.
+        </p>
+      </div>
+      <div class="grid-3">
+        <div class="panel">
+          <h3>Filtros comerciais</h3>
+          <ul class="checklist">
+            <li>Vendedor</li>
+            <li>Captador</li>
+            <li>Origem do lead</li>
+            <li>Canal de aquisição</li>
+            <li>Situação / termômetro</li>
+            <li>Previsão de fechamento</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Filtros de segmentação</h3>
+          <ul class="checklist">
+            <li>Perfil de decisão</li>
+            <li>Perfil econômico</li>
+            <li>Tipo de obra</li>
+            <li>Material principal</li>
+            <li>Faixa de valor / ticket</li>
+            <li>Localização</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Filtros operacionais</h3>
+          <ul class="checklist">
+            <li>Sem contato há X dias</li>
+            <li>Follow-up atrasado</li>
+            <li>Motivo de espera</li>
+            <li>Motivo de perda</li>
+            <li>Pós-venda pendente</li>
+            <li>Ocorrências abertas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="implantacao">
+    <div class="container">
+      <div class="section-head">
+        <h2>Plano de implantação recomendado</h2>
+        <p>
+          Para reduzir risco e acelerar adoção, a implantação pode ser feita por etapas. Isso ajuda a equipe de desenvolvimento, facilita validação com o time comercial e permite colher resultado mais cedo.
+        </p>
+      </div>
+      <div class="flow">
+        <div class="stack-card">
+          <span class="phase crm">Fase 1</span>
+          <h3>Estruturar campos e Kanban</h3>
+          <p>Adicionar origem, perfil, status, previsão, follow-up, motivos e filtros principais.</p>
+        </div>
+        <div class="stack-card">
+          <span class="phase crm">Fase 2</span>
+          <h3>Adicionar timeline</h3>
+          <p>Criar atividades, histórico e visualização clara da memória da negociação.</p>
+        </div>
+        <div class="stack-card">
+          <span class="phase crm">Fase 3</span>
+          <h3>Ativar alertas e automações</h3>
+          <p>Sem contato, follow-up vencido, previsão vencida, pós-venda automático.</p>
+        </div>
+        <div class="stack-card">
+          <span class="phase ops">Fase 4</span>
+          <h3>Conectar técnica, operação e pós-venda</h3>
+          <p>Integrar medição, caderno técnico, assinatura, entrega real, satisfação, ocorrências e recorrência.</p>
+        </div>
+        <div class="stack-card">
+          <span class="phase psv">Fase 5</span>
+          <h3>Dashboards e gestão</h3>
+          <p>Construir relatórios, indicadores executivos e painéis de acompanhamento gerencial.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="panel">
+          <h3>Resultados esperados já nas primeiras fases</h3>
+          <ul class="checklist">
+            <li>Mais visibilidade do pipeline.</li>
+            <li>Menos oportunidades esquecidas.</li>
+            <li>Mais clareza na cobrança comercial.</li>
+            <li>Base melhor para relatórios futuros.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Foco da validação com usuários</h3>
+          <ul class="checklist">
+            <li>As etapas fazem sentido para o dia a dia dos vendedores?</li>
+            <li>Os campos ajudam ou atrapalham o fluxo?</li>
+            <li>Os alertas estão chamando atenção para o que realmente importa?</li>
+            <li>Os relatórios respondem perguntas reais da gerência?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Conclusão executiva</h2>
+        <p>
+          O Instonity já está muito próximo de se tornar um CRM de alto nível para o segmento de marmoraria. A base de cadastro já existe. O que falta é organizar a camada de gestão comercial, relacionamento e inteligência. Ao fazer isso, a empresa ganha mais previsibilidade, mais controle, mais aprendizado e mais capacidade de vender bem sem depender apenas da memória ou da experiência individual de cada vendedor.
+        </p>
+      </div>
+      <div class="callout">
+        <h3>Mensagem final para diretoria e desenvolvimento</h3>
+        <p>
+          Este projeto não propõe “mais um módulo”. Ele propõe <strong>evoluir o orçamento para o papel que ele já tem na prática: centro da oportunidade comercial</strong>. Com a implantação dos campos, etapas, histórico, alertas, filtros e relatórios certos, o Instonity deixa de ser apenas um sistema de orçamento e passa a ser também uma ferramenta real de gestão comercial profissional.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">
+    <div class="container">
+      CRM Instonity • Blueprint V2.2 • Documento de apresentação para diretoria, produto e desenvolvimento
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
